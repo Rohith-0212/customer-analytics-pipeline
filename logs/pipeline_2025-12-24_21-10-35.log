@@ -1,0 +1,16 @@
+=== START 2025-12-24_21-10-35 ===
+Project: /Users/rohith12/customer-analytics-pipeline
+Python: Python 3.14.2
+Running ETL...
+Reading: /Users/rohith12/customer-analytics-pipeline/data/raw/customer_churn_raw.csv
+
+--- CHECKS ---
+Rows, Cols: (7043, 25)
+Churn rate: 0.2654
+Saved analytics: /Users/rohith12/customer-analytics-pipeline/data/processed/churn_analytics.csv
+Saved KPI summary: /Users/rohith12/customer-analytics-pipeline/data/processed/kpi_summary.csv
+Outputs OK:
+-rw-r--r--  1 rohith12  staff   1.1M Dec 24 21:10 /Users/rohith12/customer-analytics-pipeline/data/processed/churn_analytics.csv
+-rw-r--r--  1 rohith12  staff   133B Dec 24 21:10 /Users/rohith12/customer-analytics-pipeline/data/processed/kpi_summary.csv
+-rw-r--r--  1 rohith12  staff    33B Dec 24 21:10 /Users/rohith12/customer-analytics-pipeline/data/processed/last_refresh.csv
+=== END 2025-12-24_21-10-35 ===

@@ -1,0 +1,8 @@
+=== START 2025-12-27_17-45-00 ===
+Project: /Users/rohith12/customer-analytics-pipeline
+Python: Python 3.9.6
+Running ETL...
+Traceback (most recent call last):
+  File "/Users/rohith12/customer-analytics-pipeline/etl/churn_etl.py", line 1, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
